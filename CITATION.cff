@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-title: "OSCC-CAF-Score: Fibroblast & Stromal Activation Scorer for Oral Cancer"
+title: "FibroScratch-QC: Fibroblast & Stromal Activation Scorer for Oral Cancer"
 message: "If you use this software or curated marker set, please cite it as below."
 authors:
   - family-names: "Yerne"
