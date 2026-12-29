@@ -1,0 +1,20 @@
+{
+  "title": "FibroScratch-QC: Automated Wound-Healing & Scratch-Assay Image Analyzer for Human Fibroblasts",
+  "description": "An open-source image analysis tool and interactive web app for automated segmentation of cell-free gaps, wound closure percentage, and migration velocity quantification in human fibroblast scratch assays.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Yerne, Snehal Kailash"
+    }
+  ],
+  "keywords": [
+    "fibroblast",
+    "scratch assay",
+    "wound healing assay",
+    "image analysis",
+    "oral cancer",
+    "microscopy",
+    "quality control"
+  ]
+}
